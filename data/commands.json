@@ -1,0 +1,54 @@
+{
+    "version": "1.0.0",
+    "commands": [
+        {
+            "id": "cmd_mn8v497a_c23xwu",
+            "title": "Test Keybind",
+            "command": "echo hello",
+            "description": "",
+            "category": "",
+            "tags": [],
+            "folder": "",
+            "pinned": false,
+            "keybind": "Ctrl+Shift+L",
+            "createdAt": "2026-03-27T12:13:19.894Z",
+            "updatedAt": "2026-03-27T12:13:40.754Z"
+        },
+        {
+            "id": "cmd_mn7otm2a_y0rb03",
+            "title": "Check Disk Usage",
+            "command": "df -h --total",
+            "description": "Show disk space usage",
+            "category": "",
+            "tags": [],
+            "folder": "",
+            "pinned": false,
+            "createdAt": "2026-03-26T16:29:19.474Z",
+            "updatedAt": "2026-03-26T16:29:19.474Z"
+        },
+        {
+            "id": "cmd_mn7or4jq_7g18yw",
+            "title": "Deploy Production",
+            "command": "docker compose up -d --builddocker compose up -d --build",
+            "description": "Deploy app to production server",
+            "category": "",
+            "tags": [],
+            "folder": "",
+            "pinned": true,
+            "createdAt": "2026-03-26T16:27:23.462Z",
+            "updatedAt": "2026-03-26T16:27:30.961Z"
+        }
+    ],
+    "categories": [],
+    "folders": [
+        {
+            "id": "fld_mn8se2en",
+            "name": "Verif Folder"
+        }
+    ],
+    "settings": {
+        "storageType": "browser",
+        "language": "en",
+        "dataDir": ""
+    }
+}
