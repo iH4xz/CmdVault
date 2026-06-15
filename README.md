@@ -17,7 +17,7 @@
 1. **خيارات تخزين مرنة ومتعددة:**
    - **تخزين المتصفح (localStorage):** خيار خادم خفي (Serverless) لحفظ البيانات محلياً داخل متصفحك مباشرة بشكل سريع وآمن.
    - **ملف JSON (عبر خادم PHP):** تخزين البيانات في ملف `.json` محلي على خادم الاستضافة الخاص بك مع إمكانية تحديد مسار مجلد مخصص وتحديثه من الإعدادات.
-   - **مزامنة ووردبريس (WordPress API Sync):** خيار مزامنة البيانات عبر قواعد بيانات موقع ووردبريس الخاص بك باستخدام الإضافة المرفقة مع الأداة (CmdVault API Plugin)، والتي تدعم الاتصال الآمن والمصادقة المتقدمة.
+   - **مزامنة ووردبريس (WordPress API Sync):** خيار مزامنة البيانات عبر قواعد بيانات موقع ووردبريس الخاص بك باستخدام إضافة [CmdVault API Plugin](https://github.com/iH4xz/CmdVault-WP) المتوفرة على GitHub، والتي تدعم الاتصال الآمن والمصادقة المتقدمة.
 
 2. **تنظيم متقدم متعدد الأبعاد:**
    - **المجلدات (Folders):** لتصنيف وتوزيع الأوامر على مشاريع أو بيئات تشغيل مختلفة.
@@ -60,7 +60,7 @@
 
 #### 2. تهيئة مزامنة ووردبريس (إضافة المزامنة الخلفية)
 لتفعيل خيار التخزين السحابي الآمن عبر ووردبريس:
-1. انتقل إلى المجلد [WordPressPlugin](file:///c:/Users/MD-J/Cmd-Vault/WordPressPlugin) المرفق مع هذا المشروع.
+1. قم بتحميل إضافة ووردبريس من مستودع GitHub المخصص: [CmdVault-WP](https://github.com/iH4xz/CmdVault-WP).
 2. قم برفع إضافة ووردبريس وتفعيلها على موقعك.
 3. قم بإنشاء "كلمة مرور تطبيق" (Application Password) لحساب المستخدم الخاص بك في لوحة تحكم ووردبريس.
 4. من إعدادات CmdVault، اختر نوع التخزين **WordPress API** وأدخل بيانات الرابط والمستخدم والمصادقة للبدء في مزامنة وحفظ الأوامر بأمان داخل قاعدة بيانات موقعك.
@@ -80,7 +80,7 @@ With its terminal-inspired dark design, neon accent highlights, and robust featu
 1. **Hybrid Storage Backends:**
    - **Browser Storage (localStorage):** Fully serverless, fast option to keep your database locally in your browser.
    - **JSON File Storage (via PHP):** Store commands on your own server in a standard `.json` format using a simple backend API (`api.php`), with folder configurations modifiable in settings.
-   - **WordPress API Sync:** Connect securely to your WordPress site via our custom companion plugin (CmdVault API Plugin) to store and sync commands directly in your database.
+   - **WordPress API Sync:** Connect securely to your WordPress site via our custom companion plugin [CmdVault API Plugin](https://github.com/iH4xz/CmdVault-WP) on GitHub to store and sync commands directly in your database.
 
 2. **Hierarchical Organization:**
    - **Folders:** Keep different projects, servers, or deployment environments logically separated.
@@ -123,8 +123,8 @@ To run CmdVault on your own local server or cloud hosting:
 
 #### 2. WordPress Synchronization Setup (Backend REST API Connector)
 To enable server database sync with WordPress:
-1. Navigate to the [WordPressPlugin](file:///c:/Users/MD-J/Cmd-Vault/WordPressPlugin) folder inside the project.
-2. Compress and upload the plugin directory to your WordPress site and activate it.
+1. Download the WordPress plugin from its dedicated GitHub repository: [CmdVault-WP](https://github.com/iH4xz/CmdVault-WP).
+2. Upload the plugin directory to your WordPress site and activate it.
 3. Generate an "Application Password" for your administrator/editor account in the WordPress dashboard.
 4. Open the CmdVault settings, switch the storage type to **WordPress API**, input your WordPress URL and credentials, and enjoy instant, secure database syncing.
 
